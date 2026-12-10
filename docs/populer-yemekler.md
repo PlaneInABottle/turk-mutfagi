@@ -84,7 +84,7 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 | 57 | Mandalina | custom | Meyve | 100 g |
 | 58 | Luppo Sandviç Kek (tekli) | custom | Tatlı | 25 g |
 | 59 | Lavaş | custom | Temel | 60 g |
-| 60 | Et Döner (pişmiş) | custom | Et | 100 g |
+| 60 | Et Döner | custom | Et | 100 g |
 | 61 | Pirinç Pilavı | tarif | Pilav | 95 g |
 | 62 | Kavurmalı Pilav | tarif | Pilav | 90 g |
 | 63 | Mercimek Çorbası | tarif | Çorba | 250 g |
@@ -169,7 +169,7 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 - **Mandalina** — 1 orta boy ~100 g, 53 kcal; tartılan 218 g = 2,18 porsiyon = ~116 kcal.
 - **Luppo Sandviç Kek (tekli)** — 1 tekli ~25 g, 106 kcal; 184 g paket 8×23 g ise ~98 kcal.
 - **Lavaş** — 1 adet ~60 g, 170 kcal (TürKomp 06.02.0035).
-- **Et Döner (pişmiş)** — 100 g, 250 kcal (aralık ortalaması 215-291 kcal/100 g). Pilav üstü tabakta ayrıca Pirinç Pilavı girilir.
+- **Et Döner** — 100 g, 250 kcal (aralık ortalaması 215-291 kcal/100 g). Pilav üstü tabakta ayrıca Pirinç Pilavı girilir.
 
 ## Sıradaki adaylar (henüz yok)
 

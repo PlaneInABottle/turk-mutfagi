@@ -43,7 +43,7 @@ Sırayla ara:
 - `sweet chili` → Fried Meister Sweet Chili Burger.
 - `mix menü` → Fried Meister Mix Menü (Sweet Chili burger).
 - `lavaş` → Lavaş.
-- `döner` → Et Döner (pişmiş), Tavuk Döner Dürüm.
+- `döner` → Et Döner, Tavuk Döner Dürüm.
 
 4+ sonuç ve hepsi aynı yemeğin varyantıysa ya OFF paketli ürünleri geliyordur ya da gereksiz varyant eklemişsindir. Önce isimleri kontrol et; 3 pilav veya 4 kebap gibi gerçekten farklı yemekler sorun değil.
 
