@@ -34,7 +34,7 @@ git add -A && git commit -m 'merge upstream <tag/tarih>' && git push origin serv
 ```
 
 - Her release APK için `--build-number` bir artırılır (önceki: 71).
-- Yeni APK'yı server'a koy: `cp build/app/outputs/flutter-apk/app-develop-release.apk /home/mirza/Documents/Projects/turk-mutfagi/dist/apk/ONT-Develop-<n>.apk` — telefon tarayıcısından `https://mirza-ux433fn.taile7eb55.ts.net:8449/files/ONT-Develop-<n>.apk` ile indirilir.
+- Yeni APK'yı server'a koy: `cp build/app/outputs/flutter-apk/app-develop-release.apk /home/mirza/Documents/Projects/turk-mutfagi/dist/apk/OpenNutriTracker-<n>.apk` — telefon tarayıcısından `https://mirza-ux433fn.taile7eb55.ts.net:8449/files/OpenNutriTracker-<n>.apk` ile indirilir.
 - Telefondaki mevcut ONT Develop'un üstüne kurulum, aynı keystore ile imzalandığı için veri kaybı olmadan güncellenir.
 
 ## Asla commitlenmeyecekler
