@@ -1,0 +1,26 @@
+[Unit]
+Description=ont-sync - OpenNutriTracker yemek/tarif senkron sunucusu (127.0.0.1)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/mirza/Documents/Projects/turk-mutfagi/server
+Environment=ONT_SYNC_PORT=8082
+Environment=ONT_SYNC_LIBRARY_DIR=/home/mirza/Documents/Projects/turk-mutfagi/dist
+Environment=ONT_SYNC_APK_DIR=/home/mirza/Documents/Projects/turk-mutfagi/dist/apk
+Environment=ONT_SYNC_PHOTOS_DIR=/home/mirza/Documents/Projects/turk-mutfagi/photos
+Environment=ONT_SYNC_FAVOURITES_FILE=/home/mirza/Documents/Projects/turk-mutfagi/data/favourites.json
+Environment=ONT_SYNC_TEMPLATES_FILE=/home/mirza/Documents/Projects/turk-mutfagi/data/activity-templates.json
+Environment=ONT_SYNC_BACKUP_DIR=/home/mirza/Documents/Projects/turk-mutfagi/backups
+# SAPMA: varsayilan /etc/ont-sync/token bir user birimi icin yazilamaz;
+# bu makinede token ~/.config/ont-sync/token altinda tutulur (bkz. server/README.md).
+Environment=ONT_SYNC_TOKEN_FILE=/home/mirza/.config/ont-sync/token
+ExecStart=/home/mirza/Documents/Projects/turk-mutfagi/server/.venv/bin/python /home/mirza/Documents/Projects/turk-mutfagi/server/app.py
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=true
+PrivateTmp=true
+UMask=0077
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,324 @@
+recipe_name,cooked_weight_g,servings,tags,description,ingredient_code,ingredient_name,ingredient_amount_g
+Pirinç Pilavı,190,2,"pilav,tereyağlı",Tereyağlı sade pirinç pilavı,06.02.0003,Pirinç,60
+Pirinç Pilavı,,,,,01.02.0014,Tereyağı,10
+Kavurmalı Pilav,180,2,"pilav,kavurma",Kavurmalı tereyağlı pilav,06.02.0003,Pirinç,60
+Kavurmalı Pilav,,,,,01.02.0014,Tereyağı,10
+Kavurmalı Pilav,,,,,12.02.0010,Kavurma,30
+Mercimek Çorbası,250,1,"çorba,mercimek",Kırmızı mercimek çorbası,07.02.0001,Kırmızı mercimek,25
+Mercimek Çorbası,,,,,06.02.0010,Un,5
+Mercimek Çorbası,,,,,01.02.0014,Tereyağı,10
+Mercimek Çorbası,,,,,08.02.0033,Salça,5
+Mercimek Çorbası,,,,,08.01.0066,Soğan,10
+Mercimek Çorbası,,,,,08.01.0020,Havuç,10
+Menemen,220,1,"kahvaltı,yumurta",Domatesli biberli menemen,02.01.0007,Yumurta,100
+Menemen,,,,,08.01.0015,Domates,100
+Menemen,,,,,08.01.0009,Yeşil biber,30
+Menemen,,,,,01.02.0014,Tereyağı,10
+Menemen,,,,,08.01.0066,Soğan,20
+Sucuklu Yumurta,150,1,"kahvaltı,yumurta",Sucuklu yumurta,02.01.0007,Yumurta,100
+Sucuklu Yumurta,,,,,03.02.0005,Sucuk,30
+Sucuklu Yumurta,,,,,01.02.0014,Tereyağı,5
+Kuru Fasulye,250,1,"baklagil,ana yemek",Salçalı etsiz kuru fasulye,08.02.0026,Kuru fasulye,50
+Kuru Fasulye,,,,,08.01.0066,Soğan,10
+Kuru Fasulye,,,,,08.02.0033,Salça,5
+Kuru Fasulye,,,,,05.02.0003,Ayçiçek yağı,5
+Nohut Yemeği,250,1,"baklagil,ana yemek",Salçalı nohut yemeği,07.02.0003,Nohut,50
+Nohut Yemeği,,,,,08.01.0066,Soğan,10
+Nohut Yemeği,,,,,08.02.0033,Salça,5
+Nohut Yemeği,,,,,05.02.0003,Ayçiçek yağı,5
+Tavuk Sote,200,1,"tavuk,ana yemek",Sebzeli tavuk sote,03.01.0040,Tavuk göğsü,120
+Tavuk Sote,,,,,08.01.0066,Soğan,30
+Tavuk Sote,,,,,08.01.0009,Yeşil biber,30
+Tavuk Sote,,,,,08.01.0015,Domates,30
+Tavuk Sote,,,,,05.02.0003,Ayçiçek yağı,10
+Salçalı Makarna,180,1,"makarna,ana yemek",Salçalı sade makarna,06.02.0026,Makarna,60
+Salçalı Makarna,,,,,08.02.0033,Salça,10
+Salçalı Makarna,,,,,05.02.0003,Ayçiçek yağı,8
+Kısır,250,2,"meze,bulgur",Domatesli maydanozlu kısır,12.02.0058,Bulgur,60
+Kısır,,,,,08.02.0033,Salça,10
+Kısır,,,,,05.02.0003,Ayçiçek yağı,15
+Kısır,,,,,08.01.0066,Soğan,20
+Kısır,,,,,08.01.0015,Domates,20
+Kısır,,,,,08.01.0045,Maydanoz,10
+Tavuk Pilav,300,2,"pilav,tavuk",Tavuklu tereyağlı pilav,03.01.0039,Tavuk but,120
+,,,,,06.02.0003,Pirinç,60
+,,,,,01.02.0014,Tereyağı,10
+,,,,,08.01.0066,Soğan,20
+,,,,,08.02.0033,Salça,5
+Karnıyarık,250,1,"patlıcan,ana yemek",Kıymalı karnıyarık,08.01.0052,Patlıcan,200
+,,,,,USDA-KIYMA,Dana kıyma,60
+,,,,,08.01.0066,Soğan,20
+,,,,,08.01.0015,Domates,30
+,,,,,08.01.0009,Yeşil biber,20
+,,,,,08.02.0033,Salça,5
+,,,,,05.02.0003,Ayçiçek yağı,15
+İmam Bayıldı,250,1,"patlıcan,zeytinyağlı",Zeytinyağlı imam bayıldı,08.01.0052,Patlıcan,250
+,,,,,08.01.0066,Soğan,30
+,,,,,08.01.0015,Domates,50
+,,,,,08.01.0067,Sarımsak,5
+,,,,,05.02.0010,Zeytinyağı,15
+Taze Fasulye,250,1,"sebze,zeytinyağlı",Zeytinyağlı taze fasulye,08.01.0018,Taze fasulye,250
+,,,,,08.01.0066,Soğan,20
+,,,,,08.01.0015,Domates,50
+,,,,,08.02.0033,Salça,5
+,,,,,05.02.0010,Zeytinyağı,10
+Ispanak Yemeği,250,1,"sebze,ana yemek",Pirinçli ıspanak yemeği,08.01.0023,Ispanak,300
+,,,,,08.01.0066,Soğan,20
+,,,,,06.02.0003,Pirinç,15
+,,,,,08.02.0033,Salça,5
+,,,,,05.02.0003,Ayçiçek yağı,10
+Izgara Köfte,150,1,"köfte,ana yemek",Izgara köfte,USDA-KIYMA,Dana kıyma,120
+,,,,,08.01.0066,Soğan,20
+,,,,,06.02.0009,Ekmek,20
+,,,,,02.01.0007,Yumurta,20
+Sulu Köfte,300,1,"köfte,ana yemek",Sebzeli sulu köfte,USDA-KIYMA,Dana kıyma,80
+,,,,,06.02.0003,Pirinç,20
+,,,,,08.01.0066,Soğan,20
+,,,,,08.01.0015,Domates,30
+,,,,,08.01.0051,Patates,50
+,,,,,08.02.0033,Salça,5
+,,,,,05.02.0003,Ayçiçek yağı,5
+Hamsi Tava,180,1,"balık,ana yemek",Galeta unlu hamsi tava,04.01.0005,Hamsi,200
+,,,,,06.02.0023,Galeta unu,20
+,,,,,05.02.0003,Ayçiçek yağı,15
+Çoban Salatası,250,1,"salata,meze",Domatesli salatalıklı çoban salatası,08.01.0015,Domates,150
+,,,,,08.01.0021,Salatalık,100
+,,,,,08.01.0009,Yeşil biber,30
+,,,,,08.01.0066,Soğan,20
+,,,,,08.01.0045,Maydanoz,10
+,,,,,05.02.0010,Zeytinyağı,10
+,,,,,09.01.0031,Limon,10
+Cacık,250,1,"meze,süt ürünü",Yoğurtlu salatalık cacığı,01.02.0015,Yoğurt,150
+,,,,,08.01.0021,Salatalık,100
+,,,,,08.01.0067,Sarımsak,5
+,,,,,05.02.0010,Zeytinyağı,5
+Mercimek Köftesi,300,3,"meze,baklagil",Kırmızı mercimek köftesi,07.02.0001,Kırmızı mercimek,100
+,,,,,12.02.0058,Bulgur,50
+,,,,,08.01.0066,Soğan,30
+,,,,,08.02.0033,Salça,10
+,,,,,05.02.0003,Ayçiçek yağı,10
+Tarhana Çorbası,250,1,"çorba,tarhana",Tarhana çorbası,12.02.0056,Tarhana,25
+,,,,,01.02.0014,Tereyağı,5
+,,,,,08.02.0033,Salça,5
+Yayla Çorbası,250,1,"çorba,yoğurt",Yoğurtlu yayla çorbası,01.02.0015,Yoğurt,100
+,,,,,06.02.0003,Pirinç,10
+,,,,,02.01.0007,Yumurta,20
+,,,,,06.02.0010,Un,5
+,,,,,01.02.0014,Tereyağı,5
+Sütlaç,200,1,"tatlı,süt",Fırın sütlaç,01.02.0010,Süt,200
+,,,,,06.02.0003,Pirinç,20
+,,,,,10.02.0012,Şeker,30
+Kaşarlı Tost,85,1,"kahvaltı,tost",Kaşarlı tost,06.02.0009,Ekmek,50
+,,,,,01.02.0021,Kaşar peyniri,30
+,,,,,01.02.0014,Tereyağı,5
+Peynirli Gözleme,150,1,"kahvaltı,hamur işi",Peynirli gözleme,06.02.0038,Yufka,100
+,,,,,01.02.0004,Beyaz peynir,50
+,,,,,01.02.0014,Tereyağı,10
+Peynirli Börek,180,1,"kahvaltı,hamur işi",Peynirli börek,06.02.0038,Yufka,100
+,,,,,01.02.0004,Beyaz peynir,40
+,,,,,02.01.0007,Yumurta,20
+,,,,,01.02.0010,Süt,30
+,,,,,05.02.0003,Ayçiçek yağı,10
+Ezogelin Çorbası,250,1,"çorba,mercimek",Ezogelin çorbası,07.02.0001,Kırmızı mercimek,15
+,,,,,06.02.0003,Pirinç,5
+,,,,,12.02.0058,Bulgur,5
+,,,,,06.02.0010,Un,5
+,,,,,01.02.0014,Tereyağı,5
+,,,,,08.02.0033,Salça,5
+,,,,,08.01.0066,Soğan,10
+Domates Çorbası,250,1,"çorba,domates",Domates çorbası,08.01.0015,Domates,200
+,,,,,06.02.0010,Un,10
+,,,,,01.02.0014,Tereyağı,10
+,,,,,08.02.0033,Salça,5
+,,,,,01.02.0010,Süt,30
+,,,,,08.01.0066,Soğan,10
+Etli Kuru Fasulye,250,1,"baklagil,et",Etli kuru fasulye,08.02.0026,Kuru fasulye,50
+,,,,,03.01.0006,Dana eti,40
+,,,,,08.01.0066,Soğan,15
+,,,,,08.02.0033,Salça,5
+,,,,,05.02.0003,Ayçiçek yağı,5
+,,,,,08.01.0015,Domates,20
+,,,,,08.01.0009,Yeşil biber,10
+Etli Nohut,250,1,"baklagil,et",Etli nohut,07.02.0003,Nohut,50
+,,,,,03.01.0006,Dana eti,40
+,,,,,08.01.0066,Soğan,15
+,,,,,08.02.0033,Salça,5
+,,,,,05.02.0003,Ayçiçek yağı,5
+,,,,,08.01.0015,Domates,20
+,,,,,08.01.0009,Yeşil biber,10
+Türlü,300,1,"sebze,ana yemek",Karışık sebze türlüsü,08.01.0052,Patlıcan,50
+,,,,,08.01.0027,Kabak,50
+,,,,,08.01.0018,Taze fasulye,50
+,,,,,08.01.0051,Patates,50
+,,,,,08.01.0020,Havuç,30
+,,,,,08.01.0004,Bezelye,30
+,,,,,08.01.0066,Soğan,20
+,,,,,08.01.0015,Domates,30
+,,,,,08.02.0033,Salça,5
+,,,,,05.02.0003,Ayçiçek yağı,10
+İzmir Köfte,300,1,"köfte,ana yemek",Patatesli İzmir köfte,USDA-KIYMA,Dana kıyma,80
+,,,,,06.02.0009,Ekmek,20
+,,,,,02.01.0007,Yumurta,20
+,,,,,08.01.0066,Soğan,20
+,,,,,08.01.0051,Patates,100
+,,,,,08.01.0015,Domates,30
+,,,,,08.01.0009,Yeşil biber,20
+,,,,,08.02.0033,Salça,5
+,,,,,05.02.0003,Ayçiçek yağı,10
+Tavuk Şiş,200,1,"tavuk,ana yemek",Izgara tavuk şiş,03.01.0040,Tavuk göğsü,150
+,,,,,08.01.0066,Soğan,20
+,,,,,08.01.0009,Yeşil biber,30
+,,,,,08.01.0015,Domates,30
+,,,,,05.02.0003,Ayçiçek yağı,5
+Fırında Tavuk,300,1,"tavuk,ana yemek",Patatesli fırında tavuk,03.01.0039,Tavuk but,150
+,,,,,08.01.0051,Patates,150
+,,,,,08.01.0020,Havuç,50
+,,,,,08.01.0066,Soğan,20
+,,,,,05.02.0003,Ayçiçek yağı,10
+Et Sote,200,1,"et,ana yemek",Sebzeli et sote,03.01.0006,Dana eti,120
+,,,,,08.01.0066,Soğan,20
+,,,,,08.01.0009,Yeşil biber,30
+,,,,,08.01.0015,Domates,30
+,,,,,05.02.0003,Ayçiçek yağı,10
+Biber Dolma,300,1,"dolma,ana yemek",Kıymalı biber dolma,08.01.0006,Dolmalık biber,200
+,,,,,06.02.0003,Pirinç,50
+,,,,,USDA-KIYMA,Dana kıyma,40
+,,,,,08.01.0066,Soğan,20
+,,,,,08.02.0033,Salça,10
+,,,,,05.02.0003,Ayçiçek yağı,10
+,,,,,08.01.0047,Nane,1
+Yaprak Sarma,250,1,"sarma,zeytinyağlı",Zeytinyağlı yaprak sarma,09.02.0005,Asma yaprağı,100
+,,,,,06.02.0003,Pirinç,60
+,,,,,08.01.0066,Soğan,20
+,,,,,08.02.0033,Salça,10
+,,,,,05.02.0010,Zeytinyağı,15
+,,,,,08.01.0047,Nane,1
+Mücver,400,2,"sebze,kızartma",Kabak mücveri,08.01.0027,Kabak,300
+,,,,,02.01.0007,Yumurta,100
+,,,,,06.02.0010,Un,50
+,,,,,01.02.0004,Beyaz peynir,30
+,,,,,05.02.0003,Ayçiçek yağı,15
+Çiğ Köfte,300,3,"meze,bulgur",Etsiz çiğ köfte,12.02.0058,Bulgur,150
+,,,,,08.02.0033,Salça,30
+,,,,,08.01.0066,Soğan,50
+,,,,,05.02.0003,Ayçiçek yağı,20
+,,,,,08.01.0015,Domates,30
+,,,,,08.01.0045,Maydanoz,10
+Fırın Makarna,400,2,"makarna,ana yemek",Kıymalı fırın makarna,06.02.0026,Makarna,100
+,,,,,USDA-KIYMA,Dana kıyma,50
+,,,,,01.02.0010,Süt,100
+,,,,,06.02.0010,Un,10
+,,,,,01.02.0021,Kaşar peyniri,30
+,,,,,01.02.0014,Tereyağı,10
+Peynirli Makarna,300,2,"makarna,ana yemek",Peynirli makarna,06.02.0026,Makarna,100
+,,,,,01.02.0004,Beyaz peynir,50
+,,,,,01.02.0014,Tereyağı,10
+Baklava,300,6,"tatlı,baklava",Cevizli baklava,06.02.0038,Yufka,100
+,,,,,09.01.0010,Ceviz,50
+,,,,,10.02.0012,Şeker,60
+,,,,,01.02.0014,Tereyağı,40
+Muhallebi,350,2,"tatlı,süt",Sade muhallebi,01.02.0010,Süt,300
+,,,,,10.02.0012,Şeker,40
+,,,,,06.02.0020,Nişasta,20
+Haydari,250,2,"meze,yoğurt",Sarımsaklı yoğurtlu haydari,01.02.0015,Yoğurt,200
+,,,,,01.02.0004,Beyaz peynir,30
+,,,,,08.01.0067,Sarımsak,5
+,,,,,05.02.0010,Zeytinyağı,10
+,,,,,08.01.0047,Nane,1
+Bezelye Yemeği,300,1,"sebze,ana yemek",Havuçlu bezelye yemeği,08.01.0004,Bezelye,200
+,,,,,08.01.0066,Soğan,20
+,,,,,08.01.0020,Havuç,30
+,,,,,08.01.0051,Patates,50
+,,,,,08.02.0033,Salça,5
+,,,,,05.02.0003,Ayçiçek yağı,10
+Pırasa Yemeği,300,1,"sebze,ana yemek",Pirinçli pırasa yemeği,08.01.0055,Pırasa,300
+,,,,,06.02.0003,Pirinç,15
+,,,,,08.01.0020,Havuç,30
+,,,,,08.02.0033,Salça,5
+,,,,,05.02.0003,Ayçiçek yağı,10
+Lahmacun,300,2,"lahmacun,sokak yemeği",Kıymalı lahmacun,06.02.0010,Un,150
+,,,,,USDA-KIYMA,Dana kıyma,100
+,,,,,08.01.0066,Soğan,50
+,,,,,08.01.0067,Sarımsak,5
+,,,,,08.02.0033,Salça,20
+,,,,,08.01.0045,Maydanoz,10
+,,,,,05.02.0003,Ayçiçek yağı,10
+Mantı,500,3,"mantı,hamur işi",Yoğurtlu tereyağlı mantı,06.02.0010,Un,200
+,,,,,02.01.0007,Yumurta,50
+,,,,,USDA-KIYMA,Dana kıyma,100
+,,,,,08.01.0066,Soğan,30
+,,,,,01.02.0015,Yoğurt,100
+,,,,,01.02.0014,Tereyağı,15
+,,,,,08.01.0047,Nane,1
+Künefe,400,4,"tatlı,künefe",Peynirli tel kadayıf künefe,12.02.0090,Tel kadayıf,150
+,,,,,01.02.0004,Beyaz peynir,100
+,,,,,01.02.0014,Tereyağı,40
+,,,,,10.02.0012,Şeker,50
+Tavuk Döner Dürüm,300,1,"döner,tavuk,sokak yemeği",Yoğurtlu tavuk döner dürüm,03.01.0039,Tavuk but,120
+,,,,,06.02.0035,Lavaş,80
+,,,,,08.01.0066,Soğan,30
+,,,,,08.01.0015,Domates,50
+,,,,,08.01.0042,Marul,20
+,,,,,01.02.0015,Yoğurt,20
+,,,,,08.01.0067,Sarımsak,2
+,,,,,05.02.0003,Ayçiçek yağı,5
+Adana Kebap,180,1,"kebap,ızgara,acı",Kuzu kıymalı Adana kebap,USDA-LAMB-KIYMA,Kuzu kıyma,150
+,,,,,08.01.0066,Soğan,20
+,,,,,08.01.0007,Kırmızı biber,30
+,,,,,08.01.0045,Maydanoz,5
+,,,,,05.02.0003,Ayçiçek yağı,5
+İskender Kebap,350,1,"kebap,ana yemek","Pide üzeri döner, yoğurt ve tereyağlı sos",03.01.0006,Dana eti,150
+,,,,,06.02.0009,Ekmek,100
+,,,,,01.02.0015,Yoğurt,50
+,,,,,08.01.0015,Domates,50
+,,,,,01.02.0014,Tereyağı,20
+,,,,,08.02.0033,Salça,10
+Tantuni,250,1,"tantuni,sokak yemeği",Mersin usulü et tantuni,03.01.0006,Dana eti,120
+,,,,,06.02.0035,Lavaş,80
+,,,,,08.01.0066,Soğan,30
+,,,,,08.01.0015,Domates,50
+,,,,,08.01.0045,Maydanoz,10
+,,,,,05.02.0003,Ayçiçek yağı,10
+Hünkar Beğendi,450,1,"patlıcan,ana yemek",Köz patlıcan beğendi üzeri et sote,08.01.0052,Patlıcan,200
+,,,,,03.01.0006,Dana eti,150
+,,,,,01.02.0010,Süt,100
+,,,,,08.01.0066,Soğan,20
+,,,,,08.01.0015,Domates,50
+,,,,,08.02.0033,Salça,5
+,,,,,05.02.0003,Ayçiçek yağı,10
+,,,,,06.02.0010,Un,10
+,,,,,01.02.0021,Kaşar peyniri,30
+,,,,,01.02.0014,Tereyağı,15
+Beyti Kebap,250,1,"kebap,ana yemek",Yufka sarılı kıymalı beyti,USDA-KIYMA,Dana kıyma,120
+,,,,,06.02.0038,Yufka,60
+,,,,,01.02.0015,Yoğurt,50
+,,,,,08.01.0015,Domates,50
+,,,,,01.02.0014,Tereyağı,10
+,,,,,08.02.0033,Salça,5
+,,,,,08.01.0045,Maydanoz,5
+Çökertme Kebabı,380,1,"kebap,patates,ana yemek","Patates yatağında et, yoğurt ve domates sosu",03.01.0006,Dana eti,200
+,,,,,08.01.0051,Patates,150
+,,,,,01.02.0015,Yoğurt,100
+,,,,,08.01.0015,Domates,50
+,,,,,01.02.0014,Tereyağı,10
+,,,,,05.02.0003,Ayçiçek yağı,10
+Kazandibi,600,6,"tatlı,sütlü tatlı",Karamelize sütlü kazandibi,01.02.0010,Süt,500
+,,,,,10.02.0012,Şeker,80
+,,,,,06.02.0020,Nişasta,30
+,,,,,06.02.0010,Un,10
+,,,,,01.02.0014,Tereyağı,10
+Etli Ekmek,350,2,"etli ekmek,konya,hamur işi",Konya usulü etli ekmek,06.02.0010,Un,150
+,,,,,USDA-KIYMA,Dana kıyma,100
+,,,,,08.01.0066,Soğan,30
+,,,,,08.01.0015,Domates,30
+,,,,,08.01.0009,Yeşil biber,20
+,,,,,08.01.0045,Maydanoz,5
+,,,,,05.02.0003,Ayçiçek yağı,5
+Piliç Topkapı,350,2,"tavuk,pilav,ana yemek",İç pilavlı fırın tavuk but,03.01.0039,Tavuk but,200
+,,,,,06.02.0003,Pirinç,60
+,,,,,01.02.0014,Tereyağı,15
+,,,,,08.01.0066,Soğan,20
+,,,,,09.02.0009,Badem,10
+,,,,,09.02.0059,Kuş üzümü,10
+,,,,,08.02.0033,Salça,5
+,,,,,05.02.0003,Ayçiçek yağı,5
