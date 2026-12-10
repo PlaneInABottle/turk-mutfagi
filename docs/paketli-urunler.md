@@ -81,7 +81,7 @@ Etiket "1 porsiyon = 25 g, 130 kcal" diyorsa → 100 g = 520 kcal.
 
 ## Bu projeyle ilişkisi
 
-- `dist/oltt-meals.csv` içindeki 58 custom food; jenerik temel besinler + McDonald's, Burger King gibi zincir menü ürünleri. Paketli market ürünleri için yine barkod/OFF kullan.
+- `dist/oltt-meals.csv` içindeki 60 custom food; jenerik temel besinler + McDonald's, Burger King gibi zincir menü ürünleri. Paketli market ürünleri için yine barkod/OFF kullan.
 - Paketli ürünleri bu CSV'ye topluca ekleme; barkodla tek tek yönet. **Luppo Sandviç Kek (tekli)** kullanıcı isteğiyle tek kayıt olarak eklendi; normalde barkod/OFF tercih edilir.
 - **Barkodlu ürünler server sync ile de gelir:** ürünü bana gönderdiğinde (barkod + besin tablosu fotoğrafı yeterli) `data/curated/custom-foods.csv`'ye `brands` + `barcode` alanlarıyla satır eklenir, `build.py` dist CSV'sine yazar, "Şimdi güncelle" sonrası barkod taramasında uygulama önce **senin barkodlu custom kaydına** bakar (OFF'tan önce). Aynı ürünün farklı gramajı farklı barkoddur; isimler benzersiz kalsın diye grama göre ayırt edilir (örn. `Marka Ürün (82 g)`).
 - Kendi Türk ürünlerini OFF'a eklemek, uzun vadede en iyi çözüm: bir kez girersin, herkes ve tüm uygulamalar kullanır.

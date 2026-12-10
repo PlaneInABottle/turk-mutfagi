@@ -125,6 +125,6 @@ Ayarlar → Food databases ekranında:
 
 ## 9. Bu projedeki karar
 
-- **Temel pişmiş besinler, zincir ürünleri ve kullanıcı kayıtları** → custom food (`dist/oltt-meals.csv`, 58 kayıt). Big Mac, Whopper, Zinger gibi ürünler tarif değil, marka bazlı custom food olarak tutulur; Balkabaklı Kek ve Koyun Kaburga gibi tekil kayıtlar da buradadır.
+- **Temel pişmiş besinler, zincir ürünleri ve kullanıcı kayıtları** → custom food (`dist/oltt-meals.csv`, 60 kayıt). Big Mac, Whopper, Zinger gibi ürünler tarif değil, marka bazlı custom food olarak tutulur; Balkabaklı Kek ve Koyun Kaburga gibi tekil kayıtlar da buradadır.
 - **Bileşik yemekler** → tarif (`dist/oltt-recipes.csv`, 60 kayıt), pişmiş ağırlık ve porsiyon sayısı verilmiş.
 - Böylece "pirinç" aramasında "Pirinç (haşlanmış)" ve "Pirinç Pilavı" olmak üzere 2 sonuç; "kavurma" aramasında kavurma ve kavurmalı pilav çıkar.

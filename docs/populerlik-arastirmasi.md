@@ -141,4 +141,4 @@ Türk mutfağı 50 tarifken şu 10 yemek eklendi:
 
 ## Sonuç
 
-Set artık **58 custom food + 60 tarif = 118 kayıt**. Bu, 150 kayıt sınırının altında ve hem ev yemeklerini, hem dışarıda en çok karşılaşılan Türk yemeklerini, hem de popüler fast food ürünlerini kapsıyor. Yeni ekleme yapılacaksa önce popülerlik sinyaline, sonra "gerçekten farklı bir ürün mü?" sorusuna bakılmalı.
+Set artık **60 custom food + 60 tarif = 120 kayıt**. Bu, 150 kayıt sınırının altında ve hem ev yemeklerini, hem dışarıda en çok karşılaşılan Türk yemeklerini, hem de popüler fast food ürünlerini kapsıyor. Yeni ekleme yapılacaksa önce popülerlik sinyaline, sonra "gerçekten farklı bir ürün mü?" sorusuna bakılmalı.

@@ -16,7 +16,7 @@ Bu, arama listesini kısaltır; ama tek başına "pirinç" sorununu çözmez. As
 
 Ayarlar → Import Custom Food Data → `dist/oltt-meals.csv`.
 
-Bu 58 kayıt, tek başına yenilen temel besinler, zincir menü ürünleri ve kullanıcı isteğiyle eklenen kek/kaburga/burger/menü kayıtlarıdır. "Pirinç" aramasında artık "Pirinç (haşlanmış)", "burger" aramasında Big Mac / Whopper gibi kayıtlar üst sıralarda çıkar.
+Bu 60 kayıt, tek başına yenilen temel besinler, zincir menü ürünleri ve kullanıcı isteğiyle eklenen kek/kaburga/burger/menü kayıtlarıdır. "Pirinç" aramasında artık "Pirinç (haşlanmış)", "burger" aramasında Big Mac / Whopper gibi kayıtlar üst sıralarda çıkar.
 
 ## 3. Tarif setini yükle
 
@@ -42,6 +42,8 @@ Sırayla ara:
 - `kaburga` → Koyun Kaburga (pişmiş).
 - `sweet chili` → Fried Meister Sweet Chili Burger.
 - `mix menü` → Fried Meister Mix Menü (Sweet Chili burger).
+- `lavaş` → Lavaş.
+- `döner` → Et Döner (pişmiş), Tavuk Döner Dürüm.
 
 4+ sonuç ve hepsi aynı yemeğin varyantıysa ya OFF paketli ürünleri geliyordur ya da gereksiz varyant eklemişsindir. Önce isimleri kontrol et; 3 pilav veya 4 kebap gibi gerçekten farklı yemekler sorun değil.
 
@@ -95,4 +97,4 @@ TürKomp 645 kayıt, 100 besin ögesi; referans olarak harika ama kullanıcı ar
 
 ## Kısa özet
 
-**Az kayıt + doğru tarif + tek kanonik isim.** 118 kayıt hazır; 150 üst sınırına kadar sadece gerçekten farklı yemekleri ekle. Arama ekranında 1-3 anlamlı sonuç hedefle.
+**Az kayıt + doğru tarif + tek kanonik isim.** 120 kayıt hazır; 150 üst sınırına kadar sadece gerçekten farklı yemekleri ekle. Arama ekranında 1-3 anlamlı sonuç hedefle.

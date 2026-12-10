@@ -21,7 +21,7 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 5. **Zincir ürünleri marka adıyla tek kayıt.** Big Mac, Whopper, Zinger gibi ürünler tarif olarak açılmaz; resmi porsiyon değerleriyle custom food olur. Aynı ürünün küçük/orta/büyük boyu gerçekten farklı porsiyonsa ayrı kayıt olabilir.
 6. Yeni kayıt eklerken önce "bu gerçekten farklı ve popüler bir yemek mi?" diye sor. Cevap hayırsa mevcut kaydı düzenle.
 
-## Mevcut set (118 kayıt)
+## Mevcut set (120 kayıt)
 
 | # | Kanonik ad | Tür | Kategori | Porsiyon |
 |---:|---|---|---|---|
@@ -83,66 +83,68 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 | 56 | Fried Meister Mix Menü (Sweet Chili burger) | custom | Fast food | 650 g |
 | 57 | Mandalina | custom | Meyve | 100 g |
 | 58 | Luppo Sandviç Kek (tekli) | custom | Tatlı | 25 g |
-| 59 | Pirinç Pilavı | tarif | Pilav | 95 g |
-| 60 | Kavurmalı Pilav | tarif | Pilav | 90 g |
-| 61 | Mercimek Çorbası | tarif | Çorba | 250 g |
-| 62 | Menemen | tarif | Kahvaltı | 220 g |
-| 63 | Sucuklu Yumurta | tarif | Kahvaltı | 150 g |
-| 64 | Kuru Fasulye | tarif | Ana yemek | 250 g |
-| 65 | Nohut Yemeği | tarif | Ana yemek | 250 g |
-| 66 | Tavuk Sote | tarif | Ana yemek | 200 g |
-| 67 | Salçalı Makarna | tarif | Makarna | 180 g |
-| 68 | Kısır | tarif | Meze | 125 g |
-| 69 | Tavuk Pilav | tarif | Pilav | 150 g |
-| 70 | Karnıyarık | tarif | Ana yemek | 250 g |
-| 71 | İmam Bayıldı | tarif | Ana yemek | 250 g |
-| 72 | Taze Fasulye | tarif | Ana yemek | 250 g |
-| 73 | Ispanak Yemeği | tarif | Ana yemek | 250 g |
-| 74 | Izgara Köfte | tarif | Ana yemek | 150 g |
-| 75 | Sulu Köfte | tarif | Ana yemek | 300 g |
-| 76 | Hamsi Tava | tarif | Ana yemek | 180 g |
-| 77 | Çoban Salatası | tarif | Salata | 250 g |
-| 78 | Cacık | tarif | Meze | 250 g |
-| 79 | Mercimek Köftesi | tarif | Meze | 100 g |
-| 80 | Tarhana Çorbası | tarif | Çorba | 250 g |
-| 81 | Yayla Çorbası | tarif | Çorba | 250 g |
-| 82 | Sütlaç | tarif | Tatlı | 200 g |
-| 83 | Kaşarlı Tost | tarif | Kahvaltı | 85 g |
-| 84 | Peynirli Gözleme | tarif | Kahvaltı | 150 g |
-| 85 | Peynirli Börek | tarif | Kahvaltı | 180 g |
-| 86 | Ezogelin Çorbası | tarif | Çorba | 250 g |
-| 87 | Domates Çorbası | tarif | Çorba | 250 g |
-| 88 | Etli Kuru Fasulye | tarif | Ana yemek | 250 g |
-| 89 | Etli Nohut | tarif | Ana yemek | 250 g |
-| 90 | Türlü | tarif | Ana yemek | 300 g |
-| 91 | İzmir Köfte | tarif | Ana yemek | 300 g |
-| 92 | Tavuk Şiş | tarif | Ana yemek | 200 g |
-| 93 | Fırında Tavuk | tarif | Ana yemek | 300 g |
-| 94 | Et Sote | tarif | Ana yemek | 200 g |
-| 95 | Biber Dolma | tarif | Ana yemek | 300 g |
-| 96 | Yaprak Sarma | tarif | Meze | 250 g |
-| 97 | Mücver | tarif | Meze | 200 g |
-| 98 | Çiğ Köfte | tarif | Meze | 100 g |
-| 99 | Fırın Makarna | tarif | Makarna | 200 g |
-| 100 | Peynirli Makarna | tarif | Makarna | 150 g |
-| 101 | Baklava | tarif | Tatlı | 50 g |
-| 102 | Muhallebi | tarif | Tatlı | 175 g |
-| 103 | Haydari | tarif | Meze | 125 g |
-| 104 | Bezelye Yemeği | tarif | Ana yemek | 300 g |
-| 105 | Pırasa Yemeği | tarif | Ana yemek | 300 g |
-| 106 | Lahmacun | tarif | Sokak yemeği | 150 g |
-| 107 | Mantı | tarif | Ana yemek | 167 g |
-| 108 | Künefe | tarif | Tatlı | 100 g |
-| 109 | Tavuk Döner Dürüm | tarif | Sokak yemeği | 300 g |
-| 110 | Adana Kebap | tarif | Kebap | 180 g |
-| 111 | İskender Kebap | tarif | Kebap | 350 g |
-| 112 | Tantuni | tarif | Sokak yemeği | 250 g |
-| 113 | Hünkar Beğendi | tarif | Ana yemek | 450 g |
-| 114 | Beyti Kebap | tarif | Kebap | 250 g |
-| 115 | Çökertme Kebabı | tarif | Kebap | 380 g |
-| 116 | Kazandibi | tarif | Tatlı | 100 g |
-| 117 | Etli Ekmek | tarif | Hamur işi | 175 g |
-| 118 | Piliç Topkapı | tarif | Ana yemek | 175 g |
+| 59 | Lavaş | custom | Temel | 60 g |
+| 60 | Et Döner (pişmiş) | custom | Et | 100 g |
+| 61 | Pirinç Pilavı | tarif | Pilav | 95 g |
+| 62 | Kavurmalı Pilav | tarif | Pilav | 90 g |
+| 63 | Mercimek Çorbası | tarif | Çorba | 250 g |
+| 64 | Menemen | tarif | Kahvaltı | 220 g |
+| 65 | Sucuklu Yumurta | tarif | Kahvaltı | 150 g |
+| 66 | Kuru Fasulye | tarif | Ana yemek | 250 g |
+| 67 | Nohut Yemeği | tarif | Ana yemek | 250 g |
+| 68 | Tavuk Sote | tarif | Ana yemek | 200 g |
+| 69 | Salçalı Makarna | tarif | Makarna | 180 g |
+| 70 | Kısır | tarif | Meze | 125 g |
+| 71 | Tavuk Pilav | tarif | Pilav | 150 g |
+| 72 | Karnıyarık | tarif | Ana yemek | 250 g |
+| 73 | İmam Bayıldı | tarif | Ana yemek | 250 g |
+| 74 | Taze Fasulye | tarif | Ana yemek | 250 g |
+| 75 | Ispanak Yemeği | tarif | Ana yemek | 250 g |
+| 76 | Izgara Köfte | tarif | Ana yemek | 150 g |
+| 77 | Sulu Köfte | tarif | Ana yemek | 300 g |
+| 78 | Hamsi Tava | tarif | Ana yemek | 180 g |
+| 79 | Çoban Salatası | tarif | Salata | 250 g |
+| 80 | Cacık | tarif | Meze | 250 g |
+| 81 | Mercimek Köftesi | tarif | Meze | 100 g |
+| 82 | Tarhana Çorbası | tarif | Çorba | 250 g |
+| 83 | Yayla Çorbası | tarif | Çorba | 250 g |
+| 84 | Sütlaç | tarif | Tatlı | 200 g |
+| 85 | Kaşarlı Tost | tarif | Kahvaltı | 85 g |
+| 86 | Peynirli Gözleme | tarif | Kahvaltı | 150 g |
+| 87 | Peynirli Börek | tarif | Kahvaltı | 180 g |
+| 88 | Ezogelin Çorbası | tarif | Çorba | 250 g |
+| 89 | Domates Çorbası | tarif | Çorba | 250 g |
+| 90 | Etli Kuru Fasulye | tarif | Ana yemek | 250 g |
+| 91 | Etli Nohut | tarif | Ana yemek | 250 g |
+| 92 | Türlü | tarif | Ana yemek | 300 g |
+| 93 | İzmir Köfte | tarif | Ana yemek | 300 g |
+| 94 | Tavuk Şiş | tarif | Ana yemek | 200 g |
+| 95 | Fırında Tavuk | tarif | Ana yemek | 300 g |
+| 96 | Et Sote | tarif | Ana yemek | 200 g |
+| 97 | Biber Dolma | tarif | Ana yemek | 300 g |
+| 98 | Yaprak Sarma | tarif | Meze | 250 g |
+| 99 | Mücver | tarif | Meze | 200 g |
+| 100 | Çiğ Köfte | tarif | Meze | 100 g |
+| 101 | Fırın Makarna | tarif | Makarna | 200 g |
+| 102 | Peynirli Makarna | tarif | Makarna | 150 g |
+| 103 | Baklava | tarif | Tatlı | 50 g |
+| 104 | Muhallebi | tarif | Tatlı | 175 g |
+| 105 | Haydari | tarif | Meze | 125 g |
+| 106 | Bezelye Yemeği | tarif | Ana yemek | 300 g |
+| 107 | Pırasa Yemeği | tarif | Ana yemek | 300 g |
+| 108 | Lahmacun | tarif | Sokak yemeği | 150 g |
+| 109 | Mantı | tarif | Ana yemek | 167 g |
+| 110 | Künefe | tarif | Tatlı | 100 g |
+| 111 | Tavuk Döner Dürüm | tarif | Sokak yemeği | 300 g |
+| 112 | Adana Kebap | tarif | Kebap | 180 g |
+| 113 | İskender Kebap | tarif | Kebap | 350 g |
+| 114 | Tantuni | tarif | Sokak yemeği | 250 g |
+| 115 | Hünkar Beğendi | tarif | Ana yemek | 450 g |
+| 116 | Beyti Kebap | tarif | Kebap | 250 g |
+| 117 | Çökertme Kebabı | tarif | Kebap | 380 g |
+| 118 | Kazandibi | tarif | Tatlı | 100 g |
+| 119 | Etli Ekmek | tarif | Hamur işi | 175 g |
+| 120 | Piliç Topkapı | tarif | Ana yemek | 175 g |
 
 ## Popülerlik nedeniyle son eklenenler
 
@@ -166,6 +168,8 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 - **Fried Meister Mix Menü (Sweet Chili burger)** — 1 menü ~650 g, **1450 kcal** (menüdeki değer). Makrolar tahmini; içecek dahil değil.
 - **Mandalina** — 1 orta boy ~100 g, 53 kcal; tartılan 218 g = 2,18 porsiyon = ~116 kcal.
 - **Luppo Sandviç Kek (tekli)** — 1 tekli ~25 g, 106 kcal; 184 g paket 8×23 g ise ~98 kcal.
+- **Lavaş** — 1 adet ~60 g, 170 kcal (TürKomp 06.02.0035).
+- **Et Döner (pişmiş)** — 100 g, 250 kcal (aralık ortalaması 215-291 kcal/100 g). Pilav üstü tabakta ayrıca Pirinç Pilavı girilir.
 
 ## Sıradaki adaylar (henüz yok)
 
@@ -194,6 +198,6 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 
 ## Hedef
 
-- Mevcut: 58 custom + 60 tarif = **118 kayıt**.
+- Mevcut: 60 custom + 60 tarif = **120 kayıt**.
 - 150 kayıt üst sınır; yeni kayıt eklemeden önce "gerçekten farklı ve popüler mi?" kontrolü yap.
 - Arama ekranında bir yemek için 1-3 anlamlı sonuç hedefle; aynı ürünün gereksiz varyantlarını ekleme.

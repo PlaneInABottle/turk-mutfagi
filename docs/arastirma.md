@@ -121,9 +121,9 @@ dist/oltt-meals.csv       (temel custom food'lar)
 ## Bu araştırmanın pratik çıktısı
 
 - `data/curated/recipes.csv`: 60 tarif, HSGM gramajları + TürKomp değerleri + pişmiş ağırlık.
-- `data/curated/custom-foods.csv`: 58 custom food; TürKomp/USDA temel besinleri + McDonald's, Burger King, KFC, Popeyes, Domino's, Kova Waffle ve Fried Meister gibi zincir ürünleri.
+- `data/curated/custom-foods.csv`: 60 custom food; TürKomp/USDA temel besinleri + McDonald's, Burger King, KFC, Popeyes, Domino's, Kova Waffle ve Fried Meister gibi zincir ürünleri.
 - `data/reference/ingredients.csv`: 63 jenerik malzeme; kesim/çeşit varyantı yok.
-- `docs/populer-yemekler.md`: 118 kayıt hazır; 5 aday daha var.
+- `docs/populer-yemekler.md`: 120 kayıt hazır; 5 aday daha var.
 - `docs/fast-food.md`: zincir ürünleri, resmi/yaklaşık kaynaklar ve porsiyon notları.
 - `docs/populerlik-arastirmasi.md`: TasteAtlas, Yemeksepeti ve Google Trends'e göre hangi yemeklerin seçildiği.
 
@@ -137,7 +137,7 @@ Bunlar repoya dahil değil; sadece kaynak/doğrulama için tutuluyor:
 - **Kaggle yemek.com tarif seti:** `/tmp/opencode/research/kaggle/recipe-ingredient-nutrition-dataset-turkish-english-.json` (685 tarif, 866 malzeme).
 - **Crawl çıktıları:** `/tmp/opencode/research/*.md` (Lezzet, EVA.Insight, Bmag, Kalorita, Kaggle/HF sayfaları).
 
-Repoda yalnızca **63 jenerik malzeme** ve **118 kanonik kayıt** var; tam TürKomp veya 685 tariflik set içe aktarılmıyor.
+Repoda yalnızca **63 jenerik malzeme** ve **120 kanonik kayıt** var; tam TürKomp veya 685 tariflik set içe aktarılmıyor.
 
 ## Neden 645 TürKomp kaydını doğrudan import etmiyoruz?
 
