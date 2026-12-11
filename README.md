@@ -24,7 +24,7 @@ OpenNutriTracker'da Open Food Facts (OFF) her zaman açıktır ve paketli ürün
    ```
 2. OpenNutriTracker → Ayarlar → **Import Custom Food Data**:
    - `dist/oltt-meals.csv` → 60 custom food (temel besinler + fast food)
-   - `dist/oltt-recipes.csv` → 60 tarif (bileşik yemekler)
+   - `dist/oltt-recipes.csv` → 62 tarif (bileşik yemekler)
    - Tarif CSV'sini bir kez yükle; aynı dosyayı tekrar yüklersen tarifler kopyalanır.
 3. AI metin veya fotoğraf yolunu kullan: "2 yumurta, 30 g kavurma, 20 g kaşar" gibi bileşenleri ayrı yaz; ya da doğrudan "Pirinç Pilavı 1 porsiyon".
 
@@ -33,10 +33,10 @@ OpenNutriTracker'da Open Food Facts (OFF) her zaman açıktır ve paketli ürün
 ```
 data/reference/ingredients.csv    63 sade malzeme (TürKomp, 100 g değerleri; ayrı kesim varyantı yok)
 data/curated/custom-foods.csv     60 custom food (temel besinler + fast food)
-data/curated/recipes.csv          60 tarif (satır = malzeme)
+data/curated/recipes.csv          62 tarif (satır = malzeme)
 scripts/build.py                  OLT CSV'lerini ve kontrol özetini üretir
 dist/oltt-meals.csv               OLT'ye yüklenecek custom food CSV'si
-dist/oltt-recipes.csv             OLT'ye yüklenecek tarif CSV'si (60 tarif)
+dist/oltt-recipes.csv             OLT'ye yüklenecek tarif CSV'si (62 tarif)
 dist/recipe-summary.csv           100 g ve porsiyon başına kontrol tablosu
 docs/opennutritracker.md          OLT'de custom food vs tarif, CSV formatları, veritabanı ayarları
 docs/arastirma.md                 Kaynak araştırması: ne var, ne işe yarar, lisansı ne?
@@ -53,7 +53,7 @@ inbox/README.md                   Fotoğraf bırakma ve isimlendirme rehberi
 
 ## Veri kaynakları
 
-- **TürKomp** (TÜBİTAK MAM / Tarım ve Orman Bakanlığı): malzemelerin 100 g değerleri. Kişisel kullanım ücretsiz; ticari kullanım/yeniden dağıtım için sözleşme gerekir. Tam 645 kayıt bu repoda yok; yalnızca 63 jenerik malzeme türetildi.
+- **TürKomp** (TÜBİTAK MAM / Tarım ve Orman Bakanlığı): malzemelerin 100 g değerleri. Kişisel kullanım ücretsiz; ticari kullanım/yeniden dağıtım için sözleşme gerekir. Tam 645 kayıt bu repoda yok; yalnızca 64 jenerik malzeme türetildi.
 - **HSGM 2020 Toplu Beslenme Rehberi**: 433 standart Türk yemeği, porsiyon başına resmî malzeme gramajları (Ek 6). Tariflerin omurgası.
 - **TÜBER 2022**: standart porsiyon ölçüleri (ör. 1 porsiyon pilav 90-110 g).
 - **USDA FoodData Central**: TürKomp'ta olmayan pişmiş temel besinler (haşlanmış pirinç, yumurta, tavuk göğsü vb.); CC0.
@@ -64,8 +64,8 @@ Ayrıntılı kaynak değerlendirmesi ve lisans notları: [`docs/arastirma.md`](d
 
 ## Durum
 
-- 60 custom food, 60 tarif, 63 jenerik malzeme.
-- Hedef en fazla 150 sade kayıt; mevcut set 120 kayıt.
+- 60 custom food, 62 tarif, 64 jenerik malzeme.
+- Hedef en fazla 150 sade kayıt; mevcut set 122 kayıt.
 - Yeni yemek eklerken önce "bu gerçekten farklı bir yemek mi?" diye sor; aynı yemeğin varyantıysa ekleme, mevcut kaydı düzenle.
 
 ## Not

@@ -21,7 +21,7 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 5. **Zincir ürünleri marka adıyla tek kayıt.** Big Mac, Whopper, Zinger gibi ürünler tarif olarak açılmaz; resmi porsiyon değerleriyle custom food olur. Aynı ürünün küçük/orta/büyük boyu gerçekten farklı porsiyonsa ayrı kayıt olabilir.
 6. Yeni kayıt eklerken önce "bu gerçekten farklı ve popüler bir yemek mi?" diye sor. Cevap hayırsa mevcut kaydı düzenle.
 
-## Mevcut set (120 kayıt)
+## Mevcut set (122 kayıt)
 
 | # | Kanonik ad | Tür | Kategori | Porsiyon |
 |---:|---|---|---|---|
@@ -145,6 +145,8 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 | 118 | Kazandibi | tarif | Tatlı | 100 g |
 | 119 | Etli Ekmek | tarif | Hamur işi | 175 g |
 | 120 | Piliç Topkapı | tarif | Ana yemek | 175 g |
+| 121 | Et Dürüm | tarif | Sokak yemeği | 260 g |
+| 122 | Islak Hamburger | tarif | Sokak yemeği | 120 g |
 
 ## Popülerlik nedeniyle son eklenenler
 
@@ -170,6 +172,8 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 - **Luppo Sandviç Kek (tekli)** — 1 tekli ~25 g, 106 kcal; 184 g paket 8×23 g ise ~98 kcal.
 - **Lavaş** — 1 adet ~60 g, 170 kcal (TürKomp 06.02.0035).
 - **Et Döner** — 100 g, 250 kcal (aralık ortalaması 215-291 kcal/100 g). Pilav üstü tabakta ayrıca Pirinç Pilavı girilir.
+- **Et Dürüm** — 1 porsiyon 260 g (120 g et), 518 kcal.
+- **Islak Hamburger** — 1 adet 120 g, 322 kcal.
 
 ## Sıradaki adaylar (henüz yok)
 
@@ -198,6 +202,6 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 
 ## Hedef
 
-- Mevcut: 60 custom + 60 tarif = **120 kayıt**.
+- Mevcut: 60 custom + 62 tarif = **122 kayıt**.
 - 150 kayıt üst sınır; yeni kayıt eklemeden önce "gerçekten farklı ve popüler mi?" kontrolü yap.
 - Arama ekranında bir yemek için 1-3 anlamlı sonuç hedefle; aynı ürünün gereksiz varyantlarını ekleme.
