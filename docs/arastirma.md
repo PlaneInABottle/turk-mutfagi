@@ -121,9 +121,9 @@ dist/oltt-meals.csv       (temel custom food'lar)
 ## Bu araştırmanın pratik çıktısı
 
 - `data/curated/recipes.csv`: 62 tarif, HSGM gramajları + TürKomp değerleri + pişmiş ağırlık.
-- `data/curated/custom-foods.csv`: 60 custom food; TürKomp/USDA temel besinleri + McDonald's, Burger King, KFC, Popeyes, Domino's, Kova Waffle ve Fried Meister gibi zincir ürünleri.
+- `data/curated/custom-foods.csv`: 61 custom food; TürKomp/USDA temel besinleri + McDonald's, Burger King, KFC, Popeyes, Domino's, Kova Waffle ve Fried Meister gibi zincir ürünleri.
 - `data/reference/ingredients.csv`: 64 jenerik malzeme; kesim/çeşit varyantı yok.
-- `docs/populer-yemekler.md`: 122 kayıt hazır; 5 aday daha var.
+- `docs/populer-yemekler.md`: 123 kayıt hazır; 5 aday daha var.
 - `docs/fast-food.md`: zincir ürünleri, resmi/yaklaşık kaynaklar ve porsiyon notları.
 - `docs/populerlik-arastirmasi.md`: TasteAtlas, Yemeksepeti ve Google Trends'e göre hangi yemeklerin seçildiği.
 
