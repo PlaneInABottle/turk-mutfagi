@@ -23,7 +23,7 @@ OpenNutriTracker'da Open Food Facts (OFF) her zaman açıktır ve paketli ürün
    python3 scripts/check_canonical.py
    ```
 2. OpenNutriTracker → Ayarlar → **Import Custom Food Data**:
-   - `dist/oltt-meals.csv` → 61 custom food (temel besinler + fast food)
+   - `dist/oltt-meals.csv` → 62 custom food (temel besinler + fast food)
    - `dist/oltt-recipes.csv` → 62 tarif (bileşik yemekler)
    - Tarif CSV'sini bir kez yükle; aynı dosyayı tekrar yüklersen tarifler kopyalanır.
 3. AI metin veya fotoğraf yolunu kullan: "2 yumurta, 30 g kavurma, 20 g kaşar" gibi bileşenleri ayrı yaz; ya da doğrudan "Pirinç Pilavı 1 porsiyon".
@@ -32,7 +32,7 @@ OpenNutriTracker'da Open Food Facts (OFF) her zaman açıktır ve paketli ürün
 
 ```
 data/reference/ingredients.csv    64 sade malzeme (TürKomp, 100 g değerleri; ayrı kesim varyantı yok)
-data/curated/custom-foods.csv     61 custom food (temel besinler + fast food)
+data/curated/custom-foods.csv     62 custom food (temel besinler + fast food)
 data/curated/recipes.csv          62 tarif (satır = malzeme)
 scripts/build.py                  OLT CSV'lerini ve kontrol özetini üretir
 dist/oltt-meals.csv               OLT'ye yüklenecek custom food CSV'si
@@ -64,8 +64,8 @@ Ayrıntılı kaynak değerlendirmesi ve lisans notları: [`docs/arastirma.md`](d
 
 ## Durum
 
-- 61 custom food, 62 tarif, 64 jenerik malzeme.
-- Hedef en fazla 150 sade kayıt; mevcut set 123 kayıt.
+- 62 custom food, 62 tarif, 64 jenerik malzeme.
+- Hedef en fazla 150 sade kayıt; mevcut set 124 kayıt.
 - Yeni yemek eklerken önce "bu gerçekten farklı bir yemek mi?" diye sor; aynı yemeğin varyantıysa ekleme, mevcut kaydı düzenle.
 
 ## Not

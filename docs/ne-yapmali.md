@@ -47,6 +47,7 @@ Sırayla ara:
 - `ıslak` → Islak Hamburger.
 - `et dürüm` → Et Dürüm.
 - `kandil` → Kandil Simidi.
+- `yaban` → De Kuru Yaban Mersini.
 
 4+ sonuç ve hepsi aynı yemeğin varyantıysa ya OFF paketli ürünleri geliyordur ya da gereksiz varyant eklemişsindir. Önce isimleri kontrol et; 3 pilav veya 4 kebap gibi gerçekten farklı yemekler sorun değil.
 
@@ -100,4 +101,4 @@ TürKomp 645 kayıt, 100 besin ögesi; referans olarak harika ama kullanıcı ar
 
 ## Kısa özet
 
-**Az kayıt + doğru tarif + tek kanonik isim.** 123 kayıt hazır; 150 üst sınırına kadar sadece gerçekten farklı yemekleri ekle. Arama ekranında 1-3 anlamlı sonuç hedefle.
+**Az kayıt + doğru tarif + tek kanonik isim.** 124 kayıt hazır; 150 üst sınırına kadar sadece gerçekten farklı yemekleri ekle. Arama ekranında 1-3 anlamlı sonuç hedefle.
