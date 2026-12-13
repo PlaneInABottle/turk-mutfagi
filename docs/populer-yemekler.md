@@ -21,7 +21,7 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 5. **Zincir ürünleri marka adıyla tek kayıt.** Big Mac, Whopper, Zinger gibi ürünler tarif olarak açılmaz; resmi porsiyon değerleriyle custom food olur. Aynı ürünün küçük/orta/büyük boyu gerçekten farklı porsiyonsa ayrı kayıt olabilir.
 6. Yeni kayıt eklerken önce "bu gerçekten farklı ve popüler bir yemek mi?" diye sor. Cevap hayırsa mevcut kaydı düzenle.
 
-## Mevcut set (124 kayıt)
+## Mevcut set (126 kayıt)
 
 | # | Kanonik ad | Tür | Kategori | Porsiyon |
 |---:|---|---|---|---|
@@ -149,6 +149,8 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 | 122 | Islak Hamburger | tarif | Sokak yemeği | 120 g |
 | 123 | Kandil Simidi | custom | Kahvaltı | 35 g |
 | 124 | De Kuru Yaban Mersini | custom | Meyve | 20 g |
+| 125 | Unilüx Tam Buğday Sandviç Ekmeği | custom | Temel | 70 g |
+| 126 | Harras Sweet Chili Sos | custom | Sos | 20 g |
 
 ## Popülerlik nedeniyle son eklenenler
 
@@ -178,6 +180,8 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 - **Islak Hamburger** — 1 adet 120 g, 322 kcal.
 - **Kandil Simidi** — 1 küçük halka 35 g, 167 kcal (477 kcal/100 g).
 - **De Kuru Yaban Mersini** — 1 paket 20 g, 77 kcal (384 kcal/100 g, etiket değeri).
+- **Unilüx Tam Buğday Sandviç Ekmeği** — 1 adet ~70 g, 170 kcal (243 kcal/100 g, etiket değeri; barkodlu).
+- **Harras Sweet Chili Sos** — 1 porsiyon 20 g, 42 kcal (208 kcal/100 g, etiket değeri).
 
 ## Sıradaki adaylar (henüz yok)
 
@@ -206,6 +210,6 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 
 ## Hedef
 
-- Mevcut: 62 custom + 62 tarif = **124 kayıt**.
+- Mevcut: 64 custom + 62 tarif = **126 kayıt**.
 - 150 kayıt üst sınır; yeni kayıt eklemeden önce "gerçekten farklı ve popüler mi?" kontrolü yap.
 - Arama ekranında bir yemek için 1-3 anlamlı sonuç hedefle; aynı ürünün gereksiz varyantlarını ekleme.
