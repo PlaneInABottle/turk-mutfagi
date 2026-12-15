@@ -22,9 +22,9 @@ Bu 60 kayıt, tek başına yenilen temel besinler, zincir menü ürünleri ve ku
 
 Aynı ekrandan `dist/oltt-recipes.csv`.
 
-Bu 62 tarif, bileşik yemeklerdir. "Pirinç Pilavı", "Kavurmalı Pilav", "Mercimek Çorbası" gibi.
+Bu 64 tarif, bileşik yemeklerdir. "Pirinç Pilavı", "Kavurmalı Pilav", "Mercimek Çorbası" gibi.
 
-**Tek dosya:** `dist/oltt-recipes.csv` içinde 62 tarifin tamamı var. Tarif CSV'sini bir kez yükle; aynı dosyayı tekrar yüklersen tarifler kopyalanır.
+**Tek dosya:** `dist/oltt-recipes.csv` içinde 64 tarifin tamamı var. Tarif CSV'sini bir kez yükle; aynı dosyayı tekrar yüklersen tarifler kopyalanır.
 
 ## 4. Arama testini yap
 
@@ -50,6 +50,9 @@ Sırayla ara:
 - `yaban` → De Kuru Yaban Mersini.
 - `sandviç ekmeği` → Unilüx Tam Buğday Sandviç Ekmeği.
 - `tatlı biber` → Harras Sweet Chili Sos.
+- `goralı` → Goralı.
+- `sosisli` → Sosisli Sandviç, Goralı.
+- `limonata` → Limonata.
 
 4+ sonuç ve hepsi aynı yemeğin varyantıysa ya OFF paketli ürünleri geliyordur ya da gereksiz varyant eklemişsindir. Önce isimleri kontrol et; 3 pilav veya 4 kebap gibi gerçekten farklı yemekler sorun değil.
 
@@ -86,7 +89,7 @@ Tek cümle "kavurmalı kaşarlı yumurta" yazarsan model tek kalem döndürebili
 
 ## 9. Tam TürKomp'u import etme
 
-TürKomp 645 kayıt, 100 besin ögesi; referans olarak harika ama kullanıcı arayüzü için fazla detaylı. Bu projede sadece 64 jenerik malzeme var. Tam veriyi `/tmp/opencode/turkomp/` altında tut; repoya/uygulamaya alma.
+TürKomp 645 kayıt, 100 besin ögesi; referans olarak harika ama kullanıcı arayüzü için fazla detaylı. Bu projede sadece 69 jenerik malzeme var. Tam veriyi `/tmp/opencode/turkomp/` altında tut; repoya/uygulamaya alma.
 
 ## 10. Bakım ritmi
 
@@ -103,4 +106,4 @@ TürKomp 645 kayıt, 100 besin ögesi; referans olarak harika ama kullanıcı ar
 
 ## Kısa özet
 
-**Az kayıt + doğru tarif + tek kanonik isim.** 126 kayıt hazır; 150 üst sınırına kadar sadece gerçekten farklı yemekleri ekle. Arama ekranında 1-3 anlamlı sonuç hedefle.
+**Az kayıt + doğru tarif + tek kanonik isim.** 129 kayıt hazır; 150 üst sınırına kadar sadece gerçekten farklı yemekleri ekle. Arama ekranında 1-3 anlamlı sonuç hedefle.

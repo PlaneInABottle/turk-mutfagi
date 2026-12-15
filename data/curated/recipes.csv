@@ -333,3 +333,14 @@ Islak Hamburger,120,1,"hamburger,sokak yemeği",Buharda domates soslu ıslak ham
 ,,,,,08.02.0033,Salça,10
 ,,,,,01.02.0014,Tereyağı,5
 ,,,,,08.01.0066,Soğan,10
+Goralı,260,1,"sandviç,sosis,sokak yemeği","Sandviç ekmeğinde patates püresi, sosis ve turşu",CUST-SANDVIC,Sandviç ekmeği,65
+,,,,,08.01.0051,Patates,90
+,,,,,08.01.0020,Havuç,25
+,,,,,CUST-MAYONEZ,Mayonez,15
+,,,,,CUST-SOSIS,Sosis,40
+,,,,,CUST-TURSU,Kornişon turşu,15
+,,,,,08.02.0033,Salça,8
+Sosisli Sandviç,140,1,"sandviç,sosis,sokak yemeği","Sandviç ekmeğinde sosis, ketçap ve mayonez",CUST-SANDVIC,Sandviç ekmeği,65
+,,,,,CUST-SOSIS,Sosis,50
+,,,,,CUST-KETCAP,Ketçap,12
+,,,,,CUST-MAYONEZ,Mayonez,10

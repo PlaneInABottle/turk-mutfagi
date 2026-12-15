@@ -63,3 +63,8 @@ USDA-LAMB-KIYMA,Kuzu kıyma,282.0,0.0,23.4,16.6,0.0,10.2,0.0,USDA FDC 174370
 09.02.0009,Badem,600.0,10.36,50.22,20.57,2.7,3.82,12.0,TürKomp 09.02.0009
 09.02.0059,Kuş üzümü,322.0,74.69,0.64,2.0,,,4.5,TürKomp 09.02.0059
 CUST-DONER,Et döner,250,1.5,17,22,0,7,0,Ortalama döner eti (100g 215-291 kcal araligi ortasi)
+CUST-SOSIS,Sosis,280,2.0,24.0,12.0,1.0,9.0,0,Ortalama dana sosis (100 g 250-290 kcal)
+CUST-MAYONEZ,Mayonez,680,0.6,74.8,1.0,0.5,5.8,0,Ortalama mayonez (100 g 680 kcal)
+CUST-SANDVIC,Sandviç ekmeği,243,47.0,1.4,9.0,2.8,0.4,3.4,Unilüx etiketi (100 g üzerinden)
+CUST-TURSU,Kornişon turşu,15,3.0,0.2,0.6,1.0,0.0,1.2,Ortalama kornişon turşu (100 g ~15 kcal)
+CUST-KETCAP,Ketçap,100,24.0,0.1,1.2,22.0,0.0,0.3,Ortalama ketçap (100 g ~100 kcal)

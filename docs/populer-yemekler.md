@@ -21,7 +21,7 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 5. **Zincir ürünleri marka adıyla tek kayıt.** Big Mac, Whopper, Zinger gibi ürünler tarif olarak açılmaz; resmi porsiyon değerleriyle custom food olur. Aynı ürünün küçük/orta/büyük boyu gerçekten farklı porsiyonsa ayrı kayıt olabilir.
 6. Yeni kayıt eklerken önce "bu gerçekten farklı ve popüler bir yemek mi?" diye sor. Cevap hayırsa mevcut kaydı düzenle.
 
-## Mevcut set (126 kayıt)
+## Mevcut set (129 kayıt)
 
 | # | Kanonik ad | Tür | Kategori | Porsiyon |
 |---:|---|---|---|---|
@@ -151,6 +151,9 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 | 124 | De Kuru Yaban Mersini | custom | Meyve | 20 g |
 | 125 | Unilüx Tam Buğday Sandviç Ekmeği | custom | Temel | 70 g |
 | 126 | Harras Sweet Chili Sos | custom | Sos | 20 g |
+| 127 | Goralı | tarif | Sokak yemeği | 260 g |
+| 128 | Sosisli Sandviç | tarif | Sokak yemeği | 140 g |
+| 129 | Limonata | custom | İçecek | 200 ml |
 
 ## Popülerlik nedeniyle son eklenenler
 
@@ -182,6 +185,9 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 - **De Kuru Yaban Mersini** — 1 paket 20 g, 77 kcal (384 kcal/100 g, etiket değeri).
 - **Unilüx Tam Buğday Sandviç Ekmeği** — 1 adet ~70 g, 170 kcal (243 kcal/100 g, etiket değeri; barkodlu).
 - **Harras Sweet Chili Sos** — 1 porsiyon 20 g, 42 kcal (208 kcal/100 g, etiket değeri).
+- **Goralı** — 1 adet 260 g, 452 kcal (sandviç ekmeği + patates püresi + sosis + turşu).
+- **Sosisli Sandviç** — 1 adet 140 g, 378 kcal.
+- **Limonata** — 1 bardak 200 ml, 80 kcal (40 kcal/100 ml; şekerli ortalama).
 
 ## Sıradaki adaylar (henüz yok)
 
@@ -210,6 +216,6 @@ Ayrıntılı kaynaklar: [`docs/populerlik-arastirmasi.md`](populerlik-arastirmas
 
 ## Hedef
 
-- Mevcut: 64 custom + 62 tarif = **126 kayıt**.
+- Mevcut: 65 custom + 64 tarif = **129 kayıt**.
 - 150 kayıt üst sınır; yeni kayıt eklemeden önce "gerçekten farklı ve popüler mi?" kontrolü yap.
 - Arama ekranında bir yemek için 1-3 anlamlı sonuç hedefle; aynı ürünün gereksiz varyantlarını ekleme.
